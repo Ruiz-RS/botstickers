@@ -381,3 +381,7 @@ Después de esto el bot ya no puede entrar. Si lo inicias, mostrará
 
 Si cambias de teléfono o vuelves a vincular el bot, quita también el
 dispositivo viejo desde Dispositivos vinculados.
+
+
+---
+**Nota:** Este fork está alojado en el repositorio de @Ruiz-RS y contiene mejoras personalizadas. Si deseas contribuir, abre un Pull Request.
